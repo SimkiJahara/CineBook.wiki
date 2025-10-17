@@ -53,3 +53,60 @@ This part lists out what each type of user really needs from the system. These n
 - **System should be fast:** The platform must be quick and not crash, especially when many people are trying to book seats at the same time.
 - **A way to get help:** There should be a simple form or system for both Buyers and Theater Owners to report problems or give feedback.
 - **Scalability:** The platform should be built to handle more theaters and users in the future without slowing down
+
+
+### 2.3 Operating Environment
+
+This part just goes over all the tech stuff, like the hardware, software, and network environment that the Cinebook platform will run on. Basically, making sure it works smoothly for everyone, no matter what device they're using.
+
+---
+
+#### 2.3.1 Hardware
+
+For regular users, the system is designed to run on pretty much any device you've got—your desktop computer, laptop, tablet, or smartphone. No special hardware needed.
+
+On our side, for the servers, we'll need something decent. A cloud server or a dedicated one with at least 4 GB of RAM, a multi-core processor (like an Intel Core i5 or something just as good), and at least 50 GB of fast SSD storage. This is to handle the database and all the media files, you know, like movie posters and stuff.
+
+---
+
+#### 2.3.2 Operating Systems
+
+Since the whole thing is a website, it's cross-platform. You can get to it from any modern operating system. So if you have Windows 10 or 11, a newer macOS, some version of Linux, or a recent-ish iPhone or Android, you're good to go.
+
+The backend is built with Python, so for the server, we'll need a server OS. We'd prefer to use Linux (like Ubuntu Server), but Windows Server would work too.
+
+---
+
+#### 2.3.3 Software and Apps
+
+* **The Website (Frontend):** It’s built with the usual stuff—HTML5, CSS3, and JavaScript. We might use something like React.js for the interactive parts, like the seat selection map. It'll work on all the big web browsers: Chrome, Firefox, Edge, and Safari, as long as they're not super old versions.
+* **The Brains (Backend):** This runs on Python 3.8+ with the FastAPI framework. We'll use WebSockets for real-time stuff, like when you're picking a seat, it updates for everyone instantly. It'll also be hooked up to send emails and texts for your confirmations.
+* **Other Tools:** We'll need a library that can generate QR codes for the e-tickets.
+
+---
+
+#### 2.3.4 Database
+
+We're using a standard relational database, probably PostgreSQL or MySQL. This is where all the user info, movie lists, and bookings get stored. It's set up to handle different theater branches if needed. To talk to the database, we're using SQLAlchemy in Python, which just makes everything run more efficiently.
+
+---
+
+#### 2.3.5 Playing Nice with Others
+
+The platform has to connect to a few third-party services to work right.
+* **Payment:** It'll integrate with the bKash and Nagad APIs to handle payments securely.
+* **Notifications:** It'll connect to an email or SMS service to send you booking confirmations.
+* It uses all the standard web protocols (HTTP/HTTPS, WebSockets) and can even pull in movie data from other APIs if we need to.
+
+---
+
+#### 2.3.6 Network Needs
+
+You'll need a stable internet connection, obviously. We'd say at least 5 Mbps so pages don't take forever to load. For real-time features like picking a seat, a fast connection with low lag is better to avoid two people booking the same seat. All communication is secured using HTTPS. The server itself needs a rock-solid connection, with the firewall configured to let traffic through on the right ports.
+
+---
+
+#### 2.3.7 Security Stuff
+
+Security's a big deal. All the data going between your browser and our server is encrypted. When you log in with a one-time password, everything is securely hashed so it's not readable. We're following all the best practices to stop common attacks like SQL injection and XSS, mostly by using FastAPI's built-in security tools and keeping all our software up-to-date.
+
