@@ -1,3 +1,68 @@
+# Introduction
+
+## 1.1 Purpose
+
+The purpose of this software is to revolutionize the way movie-goers and theater chains interact by providing a unified, online platform for movie ticket booking.
+
+Traditionally, customers have had to physically visit booking booths and wait in long queues, or use company-specific online portals that limit their choices to a single chain and sometimes not getting seats at the hall at all.
+
+Our platform aims to eliminate these barriers by offering a comprehensive solution that connects multiple theater chains with movie-goers in a single, accessible environment.
+
+Unlike existing B2C platforms such as Star Cineplex’s seat booking website, this system is designed as a B2B2C model, enabling various theater chains to register and manage their offerings.
+
+This approach will allow users to view and book seats across all participating cinemas in their city, providing a holistic overview of movie availability and seat options.
+
+The platform will streamline the ticket purchasing process, enhance user convenience, and support theater chains in reaching a broader audience without the need to develop their own booking systems.
+
+---
+
+## 1.2 Intended Audience
+
+This document is intended for a diverse group of stakeholders involved in the development, deployment, and promotion of the Cinema Movie Ticket Registration System:
+
+- **Developers**: Responsible for designing, implementing, and maintaining the system according to specified requirements and constraints.
+- **Testers**: Tasked with validating system behavior, creating test scenarios, and ensuring that all functional and non-functional requirements are met.
+- **Quality Analysts**: Charged with developing comprehensive test strategies, analyzing project quality, and assessing system performance to ensure compliance with industry standards.
+- **Product Managers**: Oversee the development process, ensuring alignment with project requirements, and planning optimal team solutions within defined constraints.
+- **Marketing Staff**: Use the SRS to understand the project’s objectives and strategize effective product promotion to maximize user adoption and engagement.
+
+---
+
+## 1.3 Intended Use
+
+Serves as a foundational reference for all phases of development, ensuring everyone works toward the same goals.
+
+- Guides developers in designing solutions that meet both functional and non-functional requirements, helping deliver a product that matches user expectations.
+- Enables testers and quality analysts to create and execute test plans that validate system performance, reliability, and usability.
+- Helps product managers plan project activities, allocate resources, and ensure development aligns with requirements.
+- Provides marketing staff with insights into the system’s objectives, supporting effective promotional strategies.
+- Facilitates clear communication among all stakeholders, ensuring a shared understanding of project goals and deliverables.
+
+---
+
+## 1.4 Product Scope
+
+The Cinema Movie Ticket Registration System aims to:
+
+- Establish a B2B2C business model that accommodates both theater chain companies and movie-goers on a single platform.
+- Enable users to browse movie premieres and showtimes across all registered chains and their branches, providing greater choice and flexibility compared to traditional, company-specific booking systems.
+- Offer theater companies access to a wider user base and the benefits of online seat selling, reducing the need for each chain to develop and maintain its own booking infrastructure.
+- Support features such as seat selection, secure payment processing, booking confirmation, and user reviews, all within an intuitive and user-friendly interface.
+- Enhance operational efficiency for theaters and improve the overall movie-going experience for customers.
+
+---
+
+## 1.5 Risk Definitions
+
+Several risks must be considered to ensure the system’s reliability and integrity:
+
+- **Security vulnerabilities**: Potential threats arising from the use of third-party payment gateways, which could expose sensitive user data or financial information.
+- **Server overload**: The risk of system failure or degraded performance during periods of high demand, such as the release of highly anticipated movies.
+- **User abuse**: The possibility of users manipulating the theater rating system, leading to inaccurate or misleading reviews.
+- **Administrative abuse**: The risk that theater companies may misuse administrative privileges, such as unlawfully banning users who post negative reviews under the guise of enforcing a code of conduct.
+- **Regulatory compliance**: Ensuring the system adheres to relevant data protection, payment processing, and consumer rights regulations to avoid legal and reputational issues. For example: Keeping the email and contact information of the customer safe, keeping an option to delete data for customers respecting their right to privacy.
+
+
 ## 2. Overall Description
 This section provides a general description of the Cinebook platform. It talks about the intended users and what they need the system to do. This helps to set the stage by explaining who will use the product and what their main goals are.
 
