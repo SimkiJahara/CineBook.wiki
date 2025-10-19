@@ -1,6 +1,6 @@
-# Introduction
+##1. Introduction
 
-## 1.1 Purpose
+###1.1 Purpose
 
 The purpose of this software is to revolutionize the way movie-goers and theater chains interact by providing a unified, online platform for movie ticket booking.
 
@@ -16,7 +16,7 @@ The platform will streamline the ticket purchasing process, enhance user conveni
 
 ---
 
-## 1.2 Intended Audience
+###1.2 Intended Audience
 
 This document is intended for a diverse group of stakeholders involved in the development, deployment, and promotion of the Cinema Movie Ticket Registration System:
 
@@ -28,7 +28,7 @@ This document is intended for a diverse group of stakeholders involved in the de
 
 ---
 
-## 1.3 Intended Use
+###1.3 Intended Use
 
 Serves as a foundational reference for all phases of development, ensuring everyone works toward the same goals.
 
@@ -40,7 +40,7 @@ Serves as a foundational reference for all phases of development, ensuring every
 
 ---
 
-## 1.4 Product Scope
+###1.4 Product Scope
 
 The Cinema Movie Ticket Registration System aims to:
 
@@ -52,7 +52,7 @@ The Cinema Movie Ticket Registration System aims to:
 
 ---
 
-## 1.5 Risk Definitions
+###1.5 Risk Definitions
 
 Several risks must be considered to ensure the system’s reliability and integrity:
 
@@ -180,7 +180,7 @@ Security's a big deal. All the data going between your browser and our server is
 
 ---
 
-#### 2.4 Constraints
+### 2.4 Constraints
 
 ---
 #### 2.4.1 Technical Constraints
@@ -207,7 +207,7 @@ Security's a big deal. All the data going between your browser and our server is
 
 
 ---
-##### 2.5 Assumptions
+#### 2.5 Assumptions
 
 The software requirements specification in expectation that The theater Owners and customers actively use the platform. The theater owners should provide updated and accurate information like movie schedules,seat availability and pricing data.The theater owners should also provide a reliable payment gateway which is available most of the time and validates payment quickly.Also the customers actively use the platform to book tickets.
 
