@@ -178,26 +178,27 @@ You'll need a stable internet connection, obviously. We'd say at least 5 Mbps so
 
 Security's a big deal. All the data going between your browser and our server is encrypted. When you log in with a one-time password, everything is securely hashed so it's not readable. We're following all the best practices to stop common attacks like SQL injection and XSS, mostly by using FastAPI's built-in security tools and keeping all our software up-to-date.
 
-2.4 Constraints
+#### 2.4 Constraints
 
-2.4.1 Technical Constraints
+#### 2.4.1 Technical Constraints
 Use of  standard web technologies so that the movie ticket web app is  compatible with major web browsers
 Selection of appropriate payment API’s for secure payment
 Consideration of system scalability to handle an increasing number of Users and concurrent bookings
 Real time seat availability and booking synchronization  requires efficient backend and database design
-2.4.2 Time Constraints
+
+#### 2.4.2 Time Constraints
 Implementation of Specific features within a limited time maybe two weeks
 A MVP  before the semester ends
 
-2.4.3 Budget Constraints
+#### 2.4.3 Budget Constraints
 Limited financial resource available for hosting,domain registration and API subscription
 No budget Allocation for professional marketing
 
-2.4.4 Regulatory and Compliance Constraints
+#### 2.4.4 Regulatory and Compliance Constraints
 Compliance with data protection and privacy laws for storing user information and payment details.
 Respect for copyright and licensing laws when using movie posters, images, or third-party content.
 
-2.4.5 Resource Constraints
+#### 2.4.5 Resource Constraints
 No professional developers with specific technical expertise
 Use of open source software tools due to licensing and cost limitations
 
