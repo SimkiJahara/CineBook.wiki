@@ -230,7 +230,7 @@ Assumes that the information presented in this SRS accurately reflects the speci
 #### 2.5.6 Aligned objectives
 Assumes that the goals and expectations described in the SRS are fully aligned with the objectives of developers, testers, project managers, stakeholders, and end users to ensure smooth development and implementation.
 
-####2.5.7 Stakeholder Collaboration
+#### 2.5.7 Stakeholder Collaboration
 Assumes effective coordination among developers, designers, and stakeholders to ensure that the system’s requirements and objectives remain aligned throughout development.
 
 #### 2.5.8 Consistent Connectivity
