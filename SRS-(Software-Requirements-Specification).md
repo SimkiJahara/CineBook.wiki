@@ -236,6 +236,77 @@ Assumes effective coordination among developers, designers, and stakeholders to 
 #### 2.5.8 Consistent Connectivity
 Assumes that customers and theater owners  have consistent and reliable internet connectivity to ensure real-time updates of seat availability and successful transaction processing.
 
+## 3. Requirements
+
+### 3.1 Functional Requirements
+Functional requirements describe the core functionalities of the cinema booking system, focusing on user interactions, data handling, and system behaviors.
+
+#### 3.1.1 User Registration and Authentication
+
+**User Story **: As a potential user (buyer or theater owner), I want to register for an account so that I can access the system's features securely.  
+**Acceptance Criteria**:  
+- The system shall provide separate registration forms for buyers (role: user) and theater owners (role: theater).  
+- Required fields include email or phone number, password, full name, and role selection.  
+- Upon submission, the system sends an OTP (One-Time Password) via email for verification.  
+- Successful registration creates a user profile in the database and redirects to the login page.  
+- Error handling: Display clear messages for invalid inputs (weak password, duplicate email).  
+- The system prevents registration if the email/phone is already in use.  
+
+**User Story **: As a registered user (buyer or theater owner), I want to log in to my account so that I can access personalized features like bookings or dashboard.  
+**Acceptance Criteria**:  
+- The system shall provide a login form accepting email/phone and password.  
+- Upon submission, the system authenticates credentials against the database.  
+- Successful login generates a session token and redirects based on role: buyers to the movie listings page, theater owners to their dashboard.  
+- Failed login (wrong credentials) displays an error message.  
+- Include a "Forgot Password" option that sends a reset link to the registered email.  
+- Logout functionality clears the session and redirects to the home page.  
+
+**User Story **: As a registered user, I want to recover my password so that I can regain access if forgotten.  
+**Acceptance Criteria**:  
+- User enters registered email on the forgot password form.  
+- System sends a link via email.  
+- Successful reset logs the user in and updates the password in the database.  
+
+#### 3.1.2 User Profile and Booking History
+
+**User Story **: As a buyer, I want to view and edit my profile so that I can keep my information up-to-date for bookings and communications.  
+**Acceptance Criteria**:  
+- Upon login, buyers access a "My Profile" section displaying current details (name, email/phone, address, payment methods).  
+- Editable fields include name, address, phone, and adding/removing saved payment methods (bKash/Nagad accounts).  
+- Changes require confirmation.  
+- Profile photo upload is supported.  
+- System saves updates to the database and shows a success message.  
+- Validation: Ensure email/phone format is correct; prevent saving without required fields.  
+
+**User Story **: As a buyer, I want to view my booking history so that I can track past and upcoming movie tickets.  
+**Acceptance Criteria**:  
+- In the "My Bookings" section, display a list of all bookings with details: movie title, showtime, branch, seats, date, QR code, and status (confirmed, used, cancelled).  
+- Filter options: by date range, movie, or status.  
+- For upcoming bookings, show reschedule/cancel options (if within policy, e.g., 24 hours before showtime).  
+- No data for non-logged-in users; redirect to login if accessed.  
+
+**User Story **: As a theater owner, I want a dashboard to view my theater profile, branches so that I can manage my operations effectively.  
+**Acceptance Criteria**:  
+- Upon login, theater owners access a role-specific dashboard showing theater profile (name, contact info), list of branches.  
+- Editable theater profile: Update name, description, contact details, and add/remove branches (each branch includes address, seat layout).  
+- Real-time updates via WebSockets for live booking counts.  
+- Access restricted to theater owner role; super-admin can view all dashboards.  
+
+#### 3.1.3 Customer Support and Feedback System
+
+**User Story **: As a user, I want to provide feedback or ratings on the system so that I can help improve the service.  
+**Acceptance Criteria**:  
+- Post-booking or on a dedicated "Feedback" page, users submit ratings (1-5 stars) and comments on aspects like app usability, booking process, or theater experience.  
+- For system-wide feedback, include a form with optional fields for email (for follow-up).  
+- Aggregate feedback: Display average ratings publicly (anonymized) and store in database for admin review.  
+- Prevent spam: Limit submissions to one per user per week; require login for post-booking feedback.  
+- Thank-you message after submission.  
+
+**User Story **: As a theater owner or super-admin, I want to view and respond to feedback so that I can resolve user issues efficiently.  
+**Acceptance Criteria**:  
+- In the dashboard, list all feedback entries, filterable by user, category, or date.  
+- View full details, including attachments; add notes or responses if needed.  
+- For theater owners, view only tickets related to their branches; super-admin sees all.
 
 
 
