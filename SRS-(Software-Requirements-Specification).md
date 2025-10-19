@@ -178,8 +178,11 @@ You'll need a stable internet connection, obviously. We'd say at least 5 Mbps so
 
 Security's a big deal. All the data going between your browser and our server is encrypted. When you log in with a one-time password, everything is securely hashed so it's not readable. We're following all the best practices to stop common attacks like SQL injection and XSS, mostly by using FastAPI's built-in security tools and keeping all our software up-to-date.
 
+---
+
 #### 2.4 Constraints
 
+---
 #### 2.4.1 Technical Constraints
 Use of  standard web technologies so that the movie ticket web app is  compatible with major web browsers
 Selection of appropriate payment API’s for secure payment
