@@ -184,10 +184,10 @@ Security's a big deal. All the data going between your browser and our server is
 
 ---
 #### 2.4.1 Technical Constraints
-Use of  standard web technologies so that the movie ticket web app is  compatible with major web browsers
-Selection of appropriate payment API’s for secure payment
-Consideration of system scalability to handle an increasing number of Users and concurrent bookings
-Real time seat availability and booking synchronization  requires efficient backend and database design
+--Use of  standard web technologies so that the movie ticket web app is  compatible with major web browsers
+--Selection of appropriate payment API’s for secure payment
+--Consideration of system scalability to handle an increasing number of Users and concurrent bookings
+--Real time seat availability and booking synchronization  requires efficient backend and database design
 
 #### 2.4.2 Time Constraints
 Implementation of Specific features within a limited time maybe two weeks
