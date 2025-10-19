@@ -207,7 +207,8 @@ Security's a big deal. All the data going between your browser and our server is
 
 
 ---
-###2.5 Assumptions
+##### 2.5 Assumptions
+
 The software requirements specification in expectation that The theater Owners and customers actively use the platform. The theater owners should provide updated and accurate information like movie schedules,seat availability and pricing data.The theater owners should also provide a reliable payment gateway which is available most of the time and validates payment quickly.Also the customers actively use the platform to book tickets.
 
 ---
