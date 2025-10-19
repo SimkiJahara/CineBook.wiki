@@ -206,3 +206,35 @@ Security's a big deal. All the data going between your browser and our server is
 * Use of open source software tools due to licensing and cost limitations
 
 
+---
+2.5 Assumptions
+The software requirements specification in expectation that The theater Owners and customers actively use the platform. The theater owners should provide updated and accurate information like movie schedules,seat availability and pricing data.The theater owners should also provide a reliable payment gateway which is available most of the time and validates payment quickly.Also the customers actively use the platform to book tickets.
+
+---
+#### 2.5.1 User participation
+Assumes that customers will actively use this platform by searching for movies, book tickets for desired shows and complete payment promptly
+
+#### 2.5.2 User proficiency
+Assumes that customers possess a basic understanding of online platforms and can navigate, register, log in, and complete transactions without difficulty.
+
+#### 2.5.3 Administrator Authority
+Assumes that administrators(theater owners) have the necessary technical skills and authority to manage movie listings, theater schedules, seat allocations, and user accounts effectively.
+
+#### 2.5.4 Document Accessibility
+Assumes that all intended users have access to the SRS and can comprehend its content properly and effectively, fostering a unified understanding of the project objectives and requirements
+
+#### 2.5.5 Document Relevance
+Assumes that the information presented in this SRS accurately reflects the specific functional and non-functional requirements of the Movie Ticket Booking Web Application and aligns with stakeholder needs.
+
+#### 2.5.6 Aligned objectives
+Assumes that the goals and expectations described in the SRS are fully aligned with the objectives of developers, testers, project managers, stakeholders, and end users to ensure smooth development and implementation.
+
+####2.5.7 Stakeholder Collaboration
+Assumes effective coordination among developers, designers, and stakeholders to ensure that the system’s requirements and objectives remain aligned throughout development.
+
+#### 2.5.8 Consistent Connectivity
+Assumes that customers and theater owners  have consistent and reliable internet connectivity to ensure real-time updates of seat availability and successful transaction processing.
+
+
+
+
