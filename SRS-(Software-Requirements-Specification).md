@@ -308,5 +308,35 @@ Functional requirements describe the core functionalities of the cinema booking 
 - View full details, including attachments; add notes or responses if needed.  
 - For theater owners, view only tickets related to their branches; super-admin sees all.
 
+#### 3.1.4: Movie Details and Showtime Selection
 
+**User Story:** As a Movie Patron, I want to view detailed information about a movie and see a list of available showtimes so that I can choose the best time and location for my viewing experience.
 
+* **Display Movie Details**: The system must display the movie's title, synopsis, runtime, genre, cast, and high-resolution poster/image upon selection.
+* **Display Showtime List**: The system must list all available showtimes for the selected movie, filtered by date and cinema location (if applicable).
+* **Select a Showtime**: The user must be able to select an available showtime, which will then proceed to the seat selection interface.
+* **Show Price Information**: The system must clearly display the ticket price associated with the selected showtime before the user proceeds to seat selection
+
+---
+
+#### 3.1.5 Seat Selection Interface
+
+**User Story:** As a Movie Patron, I want to view an interactive seating map and easily select/deselect my seats so that I can reserve my preferred spots in the cinema hall and see the updated total cost.
+
+* **Display Seating Map**: The system must display an interactive, visual map of the cinema hall for the selected showtime.
+* **Indicate Seat Status**: The map must visually differentiate between available seats (selectable), reserved/sold seats (unselectable), and currently selected seats (by the user).
+* **Select and Deselect Seats**: The user must be able to select and deselect seats by clicking or tapping them. Selected seats must be added to a temporary reservation list.
+* **Display Total Cost**: The system must dynamically update and display the total cost based on the number of selected seats.
+* **Proceed to Checkout**: A button must be available to proceed from the seat selection interface to the payment or confirmation page.
+
+---
+
+#### 3.1.6 Movie Reviews and Ratings
+
+**User Story:** As a Movie Patron, I want to submit a rating and a written review for a movie so that I can share my opinion with the community and help others make informed viewing decisions.
+
+* **View All Reviews**: The system must display all submitted reviews and ratings for a specific movie, ordered by recency.
+* **Display Average Rating**: The system must calculate and display the current average star rating for the movie (e.g., 4.2/5 stars).
+* **Submit a Rating**: Authenticated users must be able to submit a rating between 1 and 5 stars for a movie.
+* **Submit a Text Review**: Authenticated users must be able to submit a text-based review (limited to 500 characters) along with their rating.
+* **Prevent Duplicate Review**: The system must prevent a single user from submitting more than one review per movie.
