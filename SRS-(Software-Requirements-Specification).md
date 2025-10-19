@@ -184,25 +184,25 @@ Security's a big deal. All the data going between your browser and our server is
 
 ---
 #### 2.4.1 Technical Constraints
---Use of  standard web technologies so that the movie ticket web app is  compatible with major web browsers
---Selection of appropriate payment API’s for secure payment
---Consideration of system scalability to handle an increasing number of Users and concurrent bookings
---Real time seat availability and booking synchronization  requires efficient backend and database design
+* Use of  standard web technologies so that the movie ticket web app is  compatible with major web browsers
+* Selection of appropriate payment API’s for secure payment
+* Consideration of system scalability to handle an increasing number of Users and concurrent bookings
+* Real time seat availability and booking synchronization  requires efficient backend and database design
 
 #### 2.4.2 Time Constraints
-Implementation of Specific features within a limited time maybe two weeks
-A MVP  before the semester ends
+* Implementation of Specific features within a limited time maybe two weeks
+* A MVP  before the semester ends
 
 #### 2.4.3 Budget Constraints
-Limited financial resource available for hosting,domain registration and API subscription
-No budget Allocation for professional marketing
+* Limited financial resource available for hosting,domain registration and API subscription
+* No budget Allocation for professional marketing
 
 #### 2.4.4 Regulatory and Compliance Constraints
-Compliance with data protection and privacy laws for storing user information and payment details.
-Respect for copyright and licensing laws when using movie posters, images, or third-party content.
+* Compliance with data protection and privacy laws for storing user information and payment details.
+* Respect for copyright and licensing laws when using movie posters, images, or third-party content.
 
 #### 2.4.5 Resource Constraints
-No professional developers with specific technical expertise
-Use of open source software tools due to licensing and cost limitations
+* No professional developers with specific technical expertise
+* Use of open source software tools due to licensing and cost limitations
 
 
