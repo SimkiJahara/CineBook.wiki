@@ -1,6 +1,6 @@
-##1. Introduction
+## 1.Introduction
 
-###1.1 Purpose
+### 1.1 Purpose
 
 The purpose of this software is to revolutionize the way movie-goers and theater chains interact by providing a unified, online platform for movie ticket booking.
 
@@ -16,7 +16,7 @@ The platform will streamline the ticket purchasing process, enhance user conveni
 
 ---
 
-###1.2 Intended Audience
+### 1.2 Intended Audience
 
 This document is intended for a diverse group of stakeholders involved in the development, deployment, and promotion of the Cinema Movie Ticket Registration System:
 
@@ -28,7 +28,7 @@ This document is intended for a diverse group of stakeholders involved in the de
 
 ---
 
-###1.3 Intended Use
+### 1.3 Intended Use
 
 Serves as a foundational reference for all phases of development, ensuring everyone works toward the same goals.
 
@@ -40,7 +40,7 @@ Serves as a foundational reference for all phases of development, ensuring every
 
 ---
 
-###1.4 Product Scope
+### 1.4 Product Scope
 
 The Cinema Movie Ticket Registration System aims to:
 
@@ -52,7 +52,7 @@ The Cinema Movie Ticket Registration System aims to:
 
 ---
 
-###1.5 Risk Definitions
+### 1.5 Risk Definitions
 
 Several risks must be considered to ensure the system’s reliability and integrity:
 
@@ -137,7 +137,7 @@ This part just goes over all the tech stuff, like the hardware, software, and ne
 
 #### 2.3.1 Hardware
 
-For regular users, the system is designed to run on pretty much any device you've got—your desktop computer, laptop, tablet, or smartphone. No special hardware needed.
+For regular users, the system is designed to run on pretty much any device you've got-your desktop computer, laptop, tablet, or smartphone. No special hardware needed.
 
 On our side, for the servers, we'll need something decent. A cloud server or a dedicated one with at least 4 GB of RAM, a multi-core processor (like an Intel Core i5 or something just as good), and at least 50 GB of fast SSD storage. This is to handle the database and all the media files, you know, like movie posters and stuff.
 
