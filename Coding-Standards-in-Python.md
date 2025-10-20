@@ -125,5 +125,16 @@ Example :
 
 ## Descriptive Naming Styles
 
-
+ * single lowercase letter : b . Only use in small loops . Example : for i in range(5)
+ * single Uppercase letter : B .it is Rarely Used
+ * lowercase words : use for variable names . Example : count = 10
+ * lower_case_with_underscores : Commonly used for function and variables . Example : def get_value():
+ * Uppercase words : used for short constant names . Example : PI = 3.14
+ * Upper_case_with_underscores : used for constants . Example : MAX_SPEED = 120
+ * Capitalized words(pascal case) : used for Classes . Example : class StudentRecord:
+ * mixed case : Used only if existing code follows it . Example : def getUserName():
+ * _single_leading_underscore:Marks a name as internal use only.Example: _helper_function()
+ * single_trailing_underscore_ : used in order to avoids keyword conflicts . Example : class_ = "Math"
+ * __double_leading_underscore : Name mangling for subclass protection . Example : self.__private_var = 10
+ * __double_leading_and_trailing__ : Reserved for Python system names . Example : __init__, __str__
 
