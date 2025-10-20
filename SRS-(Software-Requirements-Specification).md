@@ -413,3 +413,20 @@ Then I should see a list of movies, with their title, genres, poster, and a list
 When I click a branch from the list,  
 Then I am shown a tentative date of the premiere.
 
+#### 3.1.8 VIEW SCREENING LISTINGS PAGE
+
+**USER STORY: As a theatre-goer, I want to see a screening listings page, so that I can know the theatre chain, branch, day of the week, time-slot, hall number, and ticket price of each screening.**
+
+Given there are movie screenings available for the week,  
+When I visit the screening listings page,  
+Then I should see a list of all screenings for all movies across all theatres for the week.  
+Each screening in the screening list should have the movie title, the theatre company name, the branch of the theater, the hall of the branch, the day on which it is showing, the time-slot of the day, and lastly the ticket prices for different seats of that hall.
+
+All available screenings will be shown in the listing, unless a filter is applied. More on filtering the screening list later.
+
+A screening listing differs from a movie listing in the way that a movie card will only display the details of the movie itself (title, genre, duration, and list of theatre branches that have obtained the right to screen that movie).  
+On the other hand, a screening card will have the full detailed description of the screening:
+- Movie to be screened.
+- Where specifically it will be screened, that is, the company, branch and hall of the theater where the screening will take place.
+- When specifically it will be screened, i.e., the day and time of the screening.
+- How much the screening costs to watch, i.e., different ticket prices for different seat types of that specific hall.
