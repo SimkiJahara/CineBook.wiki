@@ -54,8 +54,7 @@ back end
 ## Usage
 
 To start add JSDoc comments to your JavaScript files like in the basic example. For a video 
-guide check this crash course: Documenting Your JavaScript | JSDoc Crash Course.
-
+guide check this crash course: [Documenting Your JavaScript | JSDoc Crash Course](https://www.youtube.com/watch?v=YK-GurROGIg)
 ## Document
 
 Start by putting a /** comment block above each module class function or variable you want 
