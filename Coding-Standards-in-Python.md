@@ -149,3 +149,23 @@ Example :
  * __double_leading_and_trailing__ : Reserved for Python system names . 
    Example : __init__, __str__
 
+## Prescriptive Naming Conventions
+
+### Names to avoid  
+Single letter names like : 'l','o','I' should be avoid  as it may be confused with numbers
+Example : 
+
+                   Bad : l = 1 
+                   letter 'l' is easily confused with 1 
+                   
+### Package and Module Names
+Modules should have short, all-lowercase names. Underscores can be used in the module name if it improves readability. Python packages should also have short, all-lowercase names, although the use of underscores is discouraged.
+Example : 
+>import mymodule
+>import datautils
+
+### class Names 
+Class names should normally use the CapWords(PascalCase) convention.The naming convention for functions may be used instead in cases where the interface is documented and used primarily as a callable.
+Example : 
+>class BankAccount : 
+    pass 
