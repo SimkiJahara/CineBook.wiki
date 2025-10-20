@@ -18,6 +18,8 @@ the team will use in the project.
 
 ## General Items
 
+* Discussion on SRS.
+* Discussion on the SRS template given by our teacher
 * Need a Trello board created for this project and team. Actions
 and other details will be posted there. Columns used need to be
 decided. Someone needs to create and invite other team members.
@@ -37,4 +39,4 @@ the usage, advantages and disadvantages) for source code level
 documentation.
 
 <img width="650" height="800" alt="1" src="https://github.com/user-attachments/assets/a14ee538-76a3-4bf9-91f1-43cff4b16066" />
-<img width="650" height="800" alt="2" src="https://github.com/user-attachments/assets/e88c4f2c-00f1-4e40-a02e-7ade043377fd" />
+<img width="650" height="800" alt="2" src="https://github.com/user-attachments/assets/b1f03e38-80a5-4074-993c-749c914f9dc6" />
