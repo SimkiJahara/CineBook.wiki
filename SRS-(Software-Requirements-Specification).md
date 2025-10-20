@@ -512,7 +512,9 @@ I will be able to apply any set of combinations of the filters detailed in the a
 
 #### 3.1.10 Payment integration for tickets
 **User Story : As a registered user , i want to make secure online payments for my booked movie tickets so that my booking can be confirmed without any issue.i want multiple payment options like : credit card,mobile banking,digital wallet and all payment ways to be secured**
+
 Success : 
+
 * The user selects a preferred payment method and will be able to completes the transaction successfully.
 
 
@@ -521,10 +523,61 @@ Success :
 
 * The system generates a digital receipt and then  proceeds to ticket confirmation
 
+Failure : 
+
+* If the payment credentials are invalid, the system will display a message : “Invalid payment details.”
+
+
+* If payment fails or is declined, user is notified: “Transaction failed. Please try again.”
+
+
+* If there is any  network issues or timeout, the system will tell  the user to retry.
+
+#### 3.1.11 Ticket Confirmation and QR Code Delivery
+**User story : As a user, I want to receive a digital confirmation and a QR code for my booked ticket so that I can easily verify and enter the cinema hall without physical tickets.i want after my payment is verified,the system will show me a ticket id and QR code representing booking details**
+
+Success:
+
+* If the payment is  successful,the system displays  a confirmation page and QR code
+* A confirmation email or SMS with the QR code is sent to the user.
+* The ticket details is saved  in the user’s booking history for future viewing or reference
+
+Failure : 
+* If the system can not generate a QR code, then it will display an alert message: “Unable to generate ticket. Please contact support.”
+
+
+* If email/SMS sending fails, the user is notified with alternative download options.
+
+
+* If the seat becomes unavailable due to concurrent booking, a full refund is initiated automatically.
+
+
+#### 3.1.12 Admin Dashboard for cinema
+**User Story : As an admin, I want to manage cinema operations through a  dashboard so that I can monitor bookings, payments, schedules, and seat availability efficiently.i want to manage all cinema related operations from one window.**
+
+Success : 
+
+* The Admin logs in securely and will be able to accesses the dashboard.
+
+
+* The dashboard displays real time information such as total bookings,revenue and seat occupancy rates.
+
+
+* The admin can easily add, update, or remove movie listings and showtimes from the system
+
+Failure : 
+
+* If the admin enters incorrect login credentials, the system displays “Access denied.”
+
+
+* If live data cannot be fetched due to a system issue, the dashboard shows: “Unable to load data. Please refresh.”
+
+
+* If the admin attempts to delete a currently active movie schedule, the system displays a warning message asking for confirmation before proceeding.
 
 
 
-### 3.1.10 Non-Functional Requirements (NFRs)
+### 3.1.13 Non-Functional Requirements (NFRs)
 Non-functional requirements describe the system's quality standards, performance goals, and operational limits that go beyond the main features. These requirements apply to the entire cinema booking system, with special focus on security, ease of use, and the ability to handle multiple users since the system supports multiple theaters.
 
 ####  Performance Requirements
