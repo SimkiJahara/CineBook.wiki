@@ -504,3 +504,34 @@ For example, if hall 1 of the Panthapath branch of Star Cineplex has three two t
 
     Acceptance Criteria (BDD Scenarios):  
 I will be able to apply any set of combinations of the filters detailed in the above child stories.
+
+
+### 3.1.10 Non-Functional Requirements (NFRs)
+Non-functional requirements describe the system's quality standards, performance goals, and operational limits that go beyond the main features. These requirements apply to the entire cinema booking system, with special focus on security, ease of use, and the ability to handle multiple users since the system supports multiple theaters.
+
+####  Performance Requirements
+* **Load Handling:** The system should handle approximately **500 concurrent users** without lagging, aiming for response times under **5 seconds** for critical operations like searching movies or processing payments.
+* **Real-Time Updates:** Real-time seat availability updates on the Seat Selection Interface must be reflected system-wide within **5 seconds**.
+* **Database Query Speed:** Database checks for listings, availability, or statistics should be **quick**, even during peak operational hours.
+
+####  Safety Requirements
+* **Data Backup and Recovery:** User data (profiles, bookings) must be backed up **daily**, and the system must be recoverable in under **4 hours** in the event of a catastrophic crash.
+* **Transaction Rollback:** The payment process must include a **rollback plan** to prevent users from being double-charged or losing funds due to transaction interruptions.
+* **Error Alerting:** If a critical error occurs (e.g., overbooking a showtime), the system must immediately **alert** the appropriate theater management personnel.
+
+#### Security Requirements
+* **Data Encryption:** All sensitive information, including passwords and personally identifiable information, must be **encrypted** both in transit and at rest.
+* **Role-Based Access Control (RBAC):** Access must be restricted based on user roles: **buyers** only see their own data, **theater owners** manage their specific branch data, and the **super-admin** has full system-wide viewing permissions.
+
+#### Software Quality Attributes
+* **Usability and Accessibility:** The system must be user-friendly with a responsive design for optimal viewing on both mobile phones and desktop computers, supporting both **English and Bengali** languages.
+* **Reliability:** The platform should aim for **99% uptime**, with automated testing implemented to catch and prevent errors.
+* **Maintainability:** The code must be **clean, well-documented**, and use Git for robust version control.
+* **Portability:** The application must function correctly across major web browsers (Chrome, Firefox, Edge) and popular operating systems/devices (Windows, Android, iOS).
+
+#### Business Rules
+* **Refund Policy:** No refunds will be issued after **one hour prior to the showtime**.
+* **Cancellation Policy:** Cancellations made within the allowable window must immediately **free up the reserved seats** for others to book.
+* **Promo Code Management:** Promo codes are restricted for use at specific theaters, are **single-use per customer**, and expire **30 days** after issuance.
+* **Age Verification:** Age-restricted movies require a quick **user verification check** at the time of booking.
+* **Payment and Commission:** The platform takes a **10% commission cut** from the ticket price, and theaters are paid **weekly** through services like bKash or similar local payment methods.
