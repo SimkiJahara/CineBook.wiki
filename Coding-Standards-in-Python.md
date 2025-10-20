@@ -162,10 +162,12 @@ Example :
 Modules should have short, all-lowercase names. Underscores can be used in the module name if it improves readability. Python packages should also have short, all-lowercase names, although the use of underscores is discouraged.
 Example : 
 > import mymodule
+
 > import datautils
 
 ### class Names 
 Class names should normally use the CapWords(PascalCase) convention.The naming convention for functions may be used instead in cases where the interface is documented and used primarily as a callable.
 Example : 
 > class BankAccount : 
+
      pass 
