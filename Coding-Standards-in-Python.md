@@ -162,7 +162,6 @@ Example :
 Modules should have short, all-lowercase names. Underscores can be used in the module name if it improves readability. Python packages should also have short, all-lowercase names, although the use of underscores is discouraged.
 Example : 
 > import mymodule
-
 > import datautils
 
 ### class Names 
@@ -174,7 +173,60 @@ Example :
 ### Type Variable Names
 Names of type variables should normally use CapWords preferring short names: T, AnyStr, Num. It is recommended to add suffixes _co or _contra to the variables used to declare covariant or contravariant behavior correspondingly:
 > from typing import TypeVar
-
 > VT_co = TypeVar('VT_co', covariant=True)
-
 > KT_contra = TypeVar('KT_contra', contravariant=True)
+
+### Exception Names 
+Because exceptions should be classes, the class naming convention applies here. However, we  should use the suffix “Error” on  exception names (if the exception actually is an error).
+Example: 
+ 
+          class InputError(Exception):
+                 pass
+### Global Variable Names
+Use lower_case_with_underscores for global variables.Prefix with _ if the variable is meant for internal use only.Example :
+          
+                  MAX_USERS = 100      # Public constant
+                  _cache = {}          # Internal use only
+
+### Function and variable Names
+Function names should be lowercase, with words separated by underscores as necessary to improve readability.Variable names follow the same convention as function names.
+mixedCase is allowed only in contexts where that’s already the prevailing style (e.g. threading.py), to retain backwards compatibility.
+Example : 
+
+               def calculate_total(price_list):
+                       total_sum = sum(price_list)
+                       return total_sum
+
+### Function and Method Arguments
+self is used for the first argument to instance methods.cls is used for the first argument to class methods.If a function argument’s name clashes with a reserved keyword, it is generally better to append a single trailing underscore rather than use an abbreviation or spelling corruption. Thus class_ is better than clss. (Perhaps better is to avoid such clashes by using a synonym.)
+Example : 
+
+           class Student:
+               def __init__(self, name, class_):
+                   self.name = name
+                   self.class_ = class_
+
+### Method Names and Instance Variables
+
+Function names should be written in all lowercase, with words separated by underscores to improve readability. A single leading underscore should be added for methods and instance variables that are intended to be non-public. When there is a need to prevent name clashes with subclasses, two leading underscores should be used to trigger Python’s name mangling mechanism. In such cases, Python automatically modifies the name by adding the class name before it. For example, if a class Foo has an attribute named __a, it cannot be accessed directly as Foo.__a, but it can still be reached as Foo._Foo__a. Generally, double leading underscores should only be applied when it is necessary to avoid name conflicts with attributes in classes that are designed to be subclassed.
+
+### Constants
+
+Constants are usually defined on a module level and written in all capital letters with underscores separating words. Examples include MAX_OVERFLOW and TOTAL.
+
+### Designing for Inheritance
+it to better to decide early which attributes are public or non-public.writing non public first is prefarable as it is easier to make it public later .
+
+## public and internal interfaces
+
+Backward compatibility guarantees apply only to public interfaces; therefore, it is essential that public and internal interfaces be clearly distinguishable. Documented interfaces are to be treated as public unless they are explicitly marked as provisional or internal. Any interface that is not documented should be regarded as internal by default.
+
+To enhance support for introspection, each module should explicitly define the names included in its public API using the __all__ attribute. If __all__ is set to an empty list, it indicates that the module does not expose any public API.
+
+Even when __all__ is properly defined, all internal interfaces—including packages, modules, classes, functions, attributes, or other names—should still be prefixed with a single leading underscore. An interface is also considered internal if it resides within a namespace (such as a package, module, or class) that is itself internal.
+
+Imported names should be regarded as implementation details. Other modules must not depend on indirect access to these imported names unless such access is explicitly documented as part of the module’s public API, as seen in examples like os.path or a package’s __init__ module that deliberately exposes submodule functionality.
+
+
+
+
