@@ -340,3 +340,76 @@ Functional requirements describe the core functionalities of the cinema booking 
 * **Submit a Rating**: Authenticated users must be able to submit a rating between 1 and 5 stars for a movie.
 * **Submit a Text Review**: Authenticated users must be able to submit a text-based review (limited to 500 characters) along with their rating.
 * **Prevent Duplicate Review**: The system must prevent a single user from submitting more than one review per movie.
+
+#### 3.1.7 VIEW MOVIE LISTINGS PAGE
+
+**USER STORY: As a theatre-goer, I want to see a movie listings page, so that I know which movies are available for watching across all theatres.** 
+
+1. **Child Story: As a theatre-goer, I want to see listings of all movies available today across all theaters, so that I know what is immediately watchable.**
+
+    Acceptance Criteria (BDD Scenarios):
+    - *Scenario: Movies are no longer available for today*  
+
+        Given there are no movies scheduled for today at a time-slot later than when I am browsing the listing,  
+When I visit the “Showing today!” page,  
+Then I should see a hyperlink saying “No more movies available for today. Check weekly movies instead” that directs me to the weekly movie listings page instead.
+
+    - *Scenario: Movies are available today*  
+
+        Given there are movies scheduled for today at a time-slot later than when I am browsing the listing,  
+When I visit the “Showing today!” page,  
+Then I should see a list of movies, with their title, genres, poster, and list of theatre branches where they are available for today.  
+
+
+    - *Scenario: User clicks on a theatre branch on a movie card*  
+
+        Given there is a movie card in the movie listings page that shows the list of branches where that movie is available today,  
+When I click a branch from the list,  
+Then I am directed to the screening listings page where the filters for the movie name, branch name and today’s date are automatically applied.  
+
+        More on the screening listings page and its filtering system later on in the document.
+
+2. **Child Story: As a theatre-goer, I want to see listings of all movies available this week across all theatres, so that I can plan for the week.**
+
+    Acceptance Criteria (BDD Scenarios):
+    - *Scenario: Movies are no longer available for this week*  
+
+        Given there are no movies scheduled for this week on a day later than when I am browsing the listing,  
+When I visit the “Showing this week!” page,  
+Then I should see a message saying “No movies available for this week. Please wait for next week’s schedule to be published.”
+
+    - *Scenario: Movies are available this week*  
+
+        Given there are movies scheduled for this week on a day later than when I am browsing the listing,  
+When I visit the “Showing this week!” page,  
+Then I should see a list of movies, with their title, genres, poster, and list of theatre branches where they are available for any day of the week.  
+
+    - *Scenario: User clicks on a theatre branch on a movie card*  
+
+        Given there is a movie card in the movie listings page that shows the list of branches where that movie is available for the week,  
+When I click a branch from the list,  
+Then I am directed to the screening listings page where the filters of the movie name and branch name are automatically applied. 
+
+        More on the screening listings page and its filtering system later on in the document.
+  
+3. **Child Story: As a theatre-goer, I want to see listings of movies that are coming soon, i.e., not yet premiered anywhere, so that I do not miss any new releases.**
+
+    Acceptance Criteria (BDD Scenarios):
+    - *Scenario: No new movies that are coming soon*  
+
+        Given there are no movies scheduled to premiere soon,  
+When I visit the “Coming Soon!” page,  
+Then I should see a hyperlink saying “We do not have any upcoming releases. Browse already available shows instead” that can direct me to the weekly movie listings page instead.
+
+    - *Scenario: Releases are coming soon*  
+
+        Given there are movies scheduled to premiere soon,  
+When I visit the “Coming Soon!” page,  
+Then I should see a list of movies, with their title, genres, poster, and a list of theatre branches where they will be available in the future.  
+
+    - *Scenario: User clicks on a theatre branch on a movie card*  
+
+        Given there is a movie card in the movie listings page that shows the list of branches where the movie will be premiering soon,  
+When I click a branch from the list,  
+Then I am shown a tentative date of the premiere.
+
