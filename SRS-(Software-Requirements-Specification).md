@@ -1,3 +1,8 @@
+# Cinebook - A Unified Cinema Ticket Booking Platform
+
+* Created by: [SM] [NF] [NS] [TN]  
+*October 2025*
+---
 ## 1.Introduction
 
 ### 1.1 Purpose
