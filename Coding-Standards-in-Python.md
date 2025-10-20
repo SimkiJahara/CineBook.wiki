@@ -109,4 +109,4 @@ While docstrings are not necessary for private/protected methods, there should b
 For multi-line docstrings, the starting triple quotes are on the same line as the documentation text, while the ending triple quotes should be on a line alone without any text next to it.  
 However, for single-line docstrings, the ending triple quotes should be on the same line. 
 
-### Naming Conventions 
+Naming Conventions 
