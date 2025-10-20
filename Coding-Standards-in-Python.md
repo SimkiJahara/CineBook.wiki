@@ -116,7 +116,8 @@ Naming Conventions include Override Principle,How to Write Descriptive Naming st
 ## Overriding Principle
 Name should reflect how objects are used , not how they are implemented.internal Consistency is more important than strict adherence
 Example : 
-                  Good:  Name Describe purpose
+
+                  Good :  Name Describe purpose
                   total_student = 50 
                   
                   Bad : Name describe implementation details
