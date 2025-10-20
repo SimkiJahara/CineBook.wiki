@@ -510,6 +510,19 @@ For example, if hall 1 of the Panthapath branch of Star Cineplex has three two t
     Acceptance Criteria (BDD Scenarios):  
 I will be able to apply any set of combinations of the filters detailed in the above child stories.
 
+#### 3.1.10 Payment integration for tickets
+**User Story : As a registered user , i want to make secure online payments for my booked movie tickets so that my booking can be confirmed without any issue.i want multiple payment options like : credit card,mobile banking,digital wallet and all payment ways to be secured**
+Success : 
+* The user selects a preferred payment method and will be able to completes the transaction successfully.
+
+
+* The payment gateway processes the transaction , confirms the payment and returns a success response.
+
+
+* The system generates a digital receipt and then  proceeds to ticket confirmation
+
+
+
 
 ### 3.1.10 Non-Functional Requirements (NFRs)
 Non-functional requirements describe the system's quality standards, performance goals, and operational limits that go beyond the main features. These requirements apply to the entire cinema booking system, with special focus on security, ease of use, and the ability to handle multiple users since the system supports multiple theaters.
