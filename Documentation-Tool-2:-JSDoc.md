@@ -8,18 +8,7 @@
 
 ## Introduction
 
-JSDoc is a powerful, open-source documentation generation tool specifically designed for 
-JavaScript code. It enables developers to embed structured comments directly in their source 
-files using a markup syntax similar to JavaDoc or Doxygen. These comments are then parsed to 
-automatically generate API documentation in formats like HTML, making it easier for teams to 
-understand code structure, functions, parameters, return values, and more. JSDoc is particularly 
-useful for projects involving HTML, CSS, and JavaScript frontends, such as our multi-tenant 
-movie ticket booking system, where it can document client-side logic for features like user 
-authentication, movie listings, seat selection, and real-time updates via WebSockets. It's widely 
-adopted because it integrates seamlessly with IDEs like Visual Studio Code for autocompletion 
-and type hints, and it serves as a lightweight alternative to TypeScript for adding type safety 
-without a build step.
-
+JSDoc is a powerful , open-source documentation generation tool specifically designed for JavaScript code. It lets developers put special comments right in thieir code files using a style like JavaDoc or Doxygen . These comments are then parsed to automatically generate API documentation in formats like HTML, making it easier for teams to understand code structure, functions, parameters, return values, and more. JSDoc is particularly useful for projects involving HTML, CSS, and JavaScript frontends, such as our multi-tenant movie ticket booking system, where it can document client-side logic for features like user authentication, movie listings, seat selection, and real-time updates via WebSockets. Many people use it because it works well with editors like Visual Studio Code for auto complete and type tips. And its a simple way to add type safety without needing to build like in TypeScript .
 ## Basic Syntax
 
 JSDoc comments begin with /** and finish with */ and they go just before the code part they 
