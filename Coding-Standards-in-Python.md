@@ -168,6 +168,13 @@ Example :
 ### class Names 
 Class names should normally use the CapWords(PascalCase) convention.The naming convention for functions may be used instead in cases where the interface is documented and used primarily as a callable.
 Example : 
-> class BankAccount : 
 
-     pass 
+            class BankAccount : 
+                       pass 
+### Type Variable Names
+Names of type variables should normally use CapWords preferring short names: T, AnyStr, Num. It is recommended to add suffixes _co or _contra to the variables used to declare covariant or contravariant behavior correspondingly:
+> from typing import TypeVar
+
+> VT_co = TypeVar('VT_co', covariant=True)
+
+> KT_contra = TypeVar('KT_contra', contravariant=True)
