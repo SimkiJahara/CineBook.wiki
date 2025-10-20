@@ -577,7 +577,7 @@ Failure :
 
 
 
-### 3.1.13 Non-Functional Requirements (NFRs)
+### 3.2 Non-Functional Requirements (NFRs)
 Non-functional requirements describe the system's quality standards, performance goals, and operational limits that go beyond the main features. These requirements apply to the entire cinema booking system, with special focus on security, ease of use, and the ability to handle multiple users since the system supports multiple theaters.
 
 ####  Performance Requirements
