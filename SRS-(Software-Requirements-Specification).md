@@ -430,3 +430,77 @@ On the other hand, a screening card will have the full detailed description of t
 - Where specifically it will be screened, that is, the company, branch and hall of the theater where the screening will take place.
 - When specifically it will be screened, i.e., the day and time of the screening.
 - How much the screening costs to watch, i.e., different ticket prices for different seat types of that specific hall.
+
+#### 3.1.9 FILTER SCREENING LISTINGS PAGE
+
+**USER STORY: As a theatre-goer, I want to see a movie listings page, so that I know which movies are available for watching across all theatres.** 
+
+1. **Child Story: As a theatre-goer, I want to filter screenings by movie title, so that I can see all the available screenings of that movie across all theatre halls on all days of the week.**
+
+    Acceptance Criteria (BDD Scenarios):  
+Given I am on the screening listings page  
+And there are screenings available for the week  
+And there is a searchable list of movies that are available to book on the platform in the filters section  
+And I can pick one or more movies from that movie list for filtering  
+When I pick the movie names that I want to filter  
+And click the Apply Filter button  
+Then I will be shown all the screenings for that specific movie across all halls of all branches of all theatre companies during the entire week.
+
+2. **Child Story: As a theatre-goer, I want to filter screenings by theatre company name, so that I can see what is available across all the branches of that specific company for the week.**
+
+    Acceptance Criteria (BDD Scenarios):  
+Given I am on the screening listings page  
+And there are screenings available for the week  
+And there is a list of theatre companies that are registered on the platform in the filters section  
+And I can pick one or more companies from that company list for filtering  
+When I pick the company names that I want to filter  
+And click the Apply Filter button  
+Then I will be shown all the screenings for all movies available across all halls of all branches of that specific theatre company during the entire week.
+  
+3. **Child Story: As a theatre-goer, I want to filter screenings by theatre branch, so that I can see what is available across all the halls of that specific branch for the week.**
+
+    Acceptance Criteria (BDD Scenarios):  
+Given I am on the screening listings page  
+And there are screenings available for the week  
+And there is a list of branches given for each theater company that is registered on the platform in the filters section  
+And I can select for filtering one or more branches from the list of branches, where the total set of my selected branches can belong to one or more theatre companies (e.g. the Panthapath branch of Star Cineplex and the Jamuna Future Park branch of Blockbuster Cinemas can be selected together)  
+When I select the theatre branches that I want to filter  
+And click the Apply Filter button  
+Then I will be shown all the screenings for all movies available across all halls of the specifically selected branches during the entire week.
+
+4. **Child Story: As a theatre-goer, I want to filter screenings by day of the week, so that I can see all screenings available across all theatres on that specific day.**
+
+    Acceptance Criteria (BDD Scenarios):  
+Given I am on the screening listings page  
+And there are screenings available for the week  
+And the days of the week are enlisted where only the current day and upcoming days can be selected (i.e. previous days are not selectable)  
+And I can pick one or more days from the available days for filtering  
+When I pick the days of the week that I want to filter  
+And click the Apply Filter button  
+Then I will be shown all the screenings for all movies available across all theatres on that specific day(s) of the week.  
+
+5. **Child Story: As a theatre-goer, I want to filter screenings by a range of time, so that I can see all screenings available across all theatres on all days within that specific time range.**
+
+    Acceptance Criteria (BDD Scenarios):  
+Given I am on the screening listings page  
+And there are screenings available for the week  
+And I can select the lower end and upper end of the time from an available time picker  
+When I input either end or both ends of the time range that I want to filter  
+And click the Apply Filter button  
+Then I will be shown all the screenings for all movies available across all theaters on all days of the week within that specific time range.   E.g., when I select 4:00pm to 6:30pm, I will be shown a filtered list of screenings starting between 4pm and 6:30pm.
+
+6. **Child Story: As a theatre-goer, I want to filter screenings by a range of ticket pricing, so that I can see all screenings available across all theatres during the entire week, given that the screening is offered within that price range.**
+
+    Acceptance Criteria (BDD Scenarios):  
+Given I am on the screening listings page  
+And there are screenings available for the week  
+And I can select the lower end and upper end of the price range from an available price picker  
+When I input either end or both ends of the price range that I want to filter  
+And click the Apply Filter button  
+Then I will be shown all the screenings for all movies available across all theatre halls on all days of the week that meet that price criteria.  
+For example, if hall 1 of the Panthapath branch of Star Cineplex has three two ticket prices (350Tk for regular seats and 550Tk for premium seats) for a screening of Zootopia on Thursday at 4:30pm, and if the price range that I filtered by is 300Tk - 400Tk, then hall 1 will show up in the filtered list as it has at least one seat type that meets the specified range.
+
+7. **Child Story: As a theatre-goer, I want to filter screenings by a combination of all available filtering parameters.**
+
+    Acceptance Criteria (BDD Scenarios):  
+I will be able to apply any set of combinations of the filters detailed in the above child stories.
