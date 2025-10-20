@@ -114,8 +114,15 @@ However, for single-line docstrings, the ending triple quotes should be on the s
 Naming Conventions include Override Principle,How to Write Descriptive Naming style,Which names to avoid,How to write package and module Names ,Class names , Variable Names,Function and method Arguments,also how to design inheritance
 
 ## Overriding Principle
-* Public names (visible to users) should follow conventions that reflect usage rather than implementation details.
+Name should reflect how objects are used , not how they are implemented.internal Consistency is more important than strict adherence
+Example : 
+                  Good:  Name Describe purpose
+                  total_student = 50 
+                  
+                  Bad : Name describe implementation details
+                  counter_variable_for_students = 50
 
-* Internal consistency within a project is more important than following global style perfectly.
+## Descriptive Naming Styles
+
 
 
