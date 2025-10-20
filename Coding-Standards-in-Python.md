@@ -140,14 +140,14 @@ Example :
    Example : class StudentRecord:
  * mixed case : Used only if existing code follows it . 
    Example : def getUserName():
- * _single_leading_underscore:Marks a name as internal use only.
+ * _single_leading_underscore: Marks a name as internal use only.
    Example: _helper_function()
  * single_trailing_underscore_ : used in order to avoids keyword conflicts . 
    Example : class_ = "Math"
  * __double_leading_underscore : Name mangling for subclass protection . 
    Example : self.__private_var = 10
  * __double_leading_and_trailing__ : Reserved for Python system names . 
-   Example : __init__, __str__
+   Example :  __init__ , __str__
 
 ## Prescriptive Naming Conventions
 
@@ -162,6 +162,7 @@ Example :
 Modules should have short, all-lowercase names. Underscores can be used in the module name if it improves readability. Python packages should also have short, all-lowercase names, although the use of underscores is discouraged.
 Example : 
 > import mymodule
+
 > import datautils
 
 ### class Names 
@@ -172,9 +173,10 @@ Example :
                        pass 
 ### Type Variable Names
 Names of type variables should normally use CapWords preferring short names: T, AnyStr, Num. It is recommended to add suffixes _co or _contra to the variables used to declare covariant or contravariant behavior correspondingly:
-> from typing import TypeVar
-> VT_co = TypeVar('VT_co', covariant=True)
-> KT_contra = TypeVar('KT_contra', contravariant=True)
+
+                         from typing import TypeVar
+                         VT_co = TypeVar('VT_co', covariant=True)
+                         KT_contra = TypeVar('KT_contra', contravariant=True)
 
 ### Exception Names 
 Because exceptions should be classes, the class naming convention applies here. However, we  should use the suffix “Error” on  exception names (if the exception actually is an error).
