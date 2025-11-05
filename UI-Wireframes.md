@@ -41,3 +41,21 @@
 # Check Request Status Page
 
 ![UI_wireframes_check_request_status](https://github.com/user-attachments/assets/fee07b0b-1f32-4544-8c67-40b704bc51e7)
+
+# Seat Selection Page
+
+![WhatsApp Image 2025-11-05 at 20 28 44](https://github.com/user-attachments/assets/b98eafa1-eb90-416d-bce3-67f3c436c117)
+
+![WhatsApp Image 2025-11-05 at 20 28 44 (1)](https://github.com/user-attachments/assets/23a5e964-5c98-4683-b013-dc57ceb2102f)
+
+# My Profile Page (Buyer)
+
+
+![WhatsApp Image 2025-11-05 at 20 28 45](https://github.com/user-attachments/assets/2859cbe4-974b-45a9-ae91-861408f6c99e)
+
+# My Bookings Page (Buyer)
+![WhatsApp Image 2025-11-05 at 20 28 45 (1)](https://github.com/user-attachments/assets/b25b7b84-b23e-4c52-96fa-293e5dadded8)
+
+
+
+
