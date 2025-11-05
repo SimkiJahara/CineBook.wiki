@@ -14,6 +14,20 @@
 
 ![UI_wireframes_screenings_listing](https://github.com/user-attachments/assets/b588edb1-c2af-4121-83ad-798eb1b50d4a)
 
+# Seat Selection Page
+
+![WhatsApp Image 2025-11-05 at 20 28 44](https://github.com/user-attachments/assets/b98eafa1-eb90-416d-bce3-67f3c436c117)
+
+![WhatsApp Image 2025-11-05 at 20 28 44 (1)](https://github.com/user-attachments/assets/23a5e964-5c98-4683-b013-dc57ceb2102f)
+
+Adding an Order Details section after the seat selection layout to see real-time update of price. It includes a Make Payment button to redirect to the selected third party gateway.
+
+![UI_wireframes_seat_selection](https://github.com/user-attachments/assets/6be51264-03f1-4baa-956d-2ec01cb10fbb)
+
+# Order Confirmation Page
+
+![UI_wireframes_order_confirmation](https://github.com/user-attachments/assets/d516c8aa-03aa-48ba-bb0f-e5b521ddef86)
+
 # Theatre Manager Dashboard
 
 ![UI_wireframes_manager_dashboard](https://github.com/user-attachments/assets/533d18fb-5572-4ac6-8ba9-9f1939111bdd)
@@ -41,20 +55,6 @@
 # Check Request Status Page
 
 ![UI_wireframes_check_request_status](https://github.com/user-attachments/assets/fee07b0b-1f32-4544-8c67-40b704bc51e7)
-
-# Seat Selection Page
-
-![WhatsApp Image 2025-11-05 at 20 28 44](https://github.com/user-attachments/assets/b98eafa1-eb90-416d-bce3-67f3c436c117)
-
-![WhatsApp Image 2025-11-05 at 20 28 44 (1)](https://github.com/user-attachments/assets/23a5e964-5c98-4683-b013-dc57ceb2102f)
-
-Adding an Order Details section after the seat selection layout to see real-time update of price. It includes a Make Payment button to redirect to the selected third party gateway.
-
-![UI_wireframes_seat_selection](https://github.com/user-attachments/assets/6be51264-03f1-4baa-956d-2ec01cb10fbb)
-
-# Order Confirmation Page
-
-![UI_wireframes_order_confirmation](https://github.com/user-attachments/assets/d516c8aa-03aa-48ba-bb0f-e5b521ddef86)
 
 # My Profile Page (Buyer)
 
