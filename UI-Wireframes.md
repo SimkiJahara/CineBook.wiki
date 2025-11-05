@@ -1,21 +1,43 @@
 # Home Page
 
+![UI_wireframes_homepage](https://github.com/user-attachments/assets/7ffe2092-1cf4-4e1c-bcab-3227d626b45f)
+
 # Movie Catalogue Page
+
+![UI_wireframes_movie_listing](https://github.com/user-attachments/assets/67e9d08a-7f66-47b7-8b88-daa6f74d6b19)
 
 # Theatres Page
 
+![UI_wireframes_theatres_listing](https://github.com/user-attachments/assets/c2978bc8-cf59-43b9-a483-0b485839135b)
+
 # Screening Listings Page
+
+![UI_wireframes_screenings_listing](https://github.com/user-attachments/assets/b588edb1-c2af-4121-83ad-798eb1b50d4a)
 
 # Theatre Manager Dashboard
 
+![UI_wireframes_manager_dashboard](https://github.com/user-attachments/assets/533d18fb-5572-4ac6-8ba9-9f1939111bdd)
+
 # Schedule Screenings Page
+
+![UI_wireframes_schedule_screening](https://github.com/user-attachments/assets/d2ef66d5-4892-49cf-9e79-fc71f36a64a1)
 
 # View Unpublished Screenings Page
 
+![UI_wireframes_unpublished_screenings](https://github.com/user-attachments/assets/d0ff465b-0af0-443a-80f3-a37012397526)
+
 # View Published Screenings Page
+
+![UI_wireframes_published_screenings](https://github.com/user-attachments/assets/a8bdb774-effd-4f59-a82c-76e593f8b4ed)
 
 # View Past Screenings Page
 
+![UI_wireframes_past_screenings](https://github.com/user-attachments/assets/2728802c-6198-4a9c-bc7e-5aa9ecb61ee4)
+
 # Request Movie Addition Page
 
+![UI_wireframes_request_movie](https://github.com/user-attachments/assets/64b6f977-bc1c-403c-8a37-3f84b6c517ea)
+
 # Check Request Status Page
+
+![UI_wireframes_check_request_status](https://github.com/user-attachments/assets/fee07b0b-1f32-4544-8c67-40b704bc51e7)
