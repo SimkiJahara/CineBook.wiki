@@ -48,14 +48,17 @@
 
 ![WhatsApp Image 2025-11-05 at 20 28 44 (1)](https://github.com/user-attachments/assets/23a5e964-5c98-4683-b013-dc57ceb2102f)
 
-# My Profile Page (Buyer)
+Adding an Order Details section after the seat selection layout to see real-time update of price. It includes a Make Payment button to redirect to the selected third party gateway.
 
+![UI_wireframes_seat_selection](https://github.com/user-attachments/assets/6be51264-03f1-4baa-956d-2ec01cb10fbb)
+
+# Order Confirmation Page
+
+![UI_wireframes_order_confirmation](https://github.com/user-attachments/assets/d516c8aa-03aa-48ba-bb0f-e5b521ddef86)
+
+# My Profile Page (Buyer)
 
 ![WhatsApp Image 2025-11-05 at 20 28 45](https://github.com/user-attachments/assets/2859cbe4-974b-45a9-ae91-861408f6c99e)
 
 # My Bookings Page (Buyer)
 ![WhatsApp Image 2025-11-05 at 20 28 45 (1)](https://github.com/user-attachments/assets/b25b7b84-b23e-4c52-96fa-293e5dadded8)
-
-
-
-
