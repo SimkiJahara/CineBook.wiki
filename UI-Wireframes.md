@@ -5,7 +5,7 @@
 # User Registration page
 ![1000002462](https://github.com/user-attachments/assets/cb2ff8e2-1a83-44e9-b557-e46beacfc1be)
 
-# Theater Owner Refistration Page
+# Theater Owner Registration Page
 ![1000002463](https://github.com/user-attachments/assets/c186dc71-d56c-4263-8c8f-8b3b5111f6f7)
 
 # Login Page
