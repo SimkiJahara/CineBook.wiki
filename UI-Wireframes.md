@@ -1,10 +1,18 @@
-# Login Page
-![1000002461](https://github.com/user-attachments/assets/2568640b-5e30-40da-8df2-3d039220040d)
-
-
 # Home Page
 
 ![UI_wireframes_homepage](https://github.com/user-attachments/assets/7ffe2092-1cf4-4e1c-bcab-3227d626b45f)
+
+# User Registration page
+![1000002462](https://github.com/user-attachments/assets/cb2ff8e2-1a83-44e9-b557-e46beacfc1be)
+
+# Theater Owner Refistration Page
+![1000002463](https://github.com/user-attachments/assets/c186dc71-d56c-4263-8c8f-8b3b5111f6f7)
+
+# Login Page
+![1000002461](https://github.com/user-attachments/assets/2568640b-5e30-40da-8df2-3d039220040d)
+
+# Forgot Password Page
+![1000002464](https://github.com/user-attachments/assets/7cddf948-a0b0-4474-99cd-34c44b7076a5)
 
 # Movie Catalogue Page
 
@@ -27,6 +35,10 @@
 Adding an Order Details section after the seat selection layout to see real-time update of price. It includes a Make Payment button to redirect to the selected third party gateway.
 
 ![UI_wireframes_seat_selection](https://github.com/user-attachments/assets/6be51264-03f1-4baa-956d-2ec01cb10fbb)
+
+# payment page
+![1000002464(1)](https://github.com/user-attachments/assets/ef562394-7266-494b-acce-281eed111b3c)
+
 
 # Order Confirmation Page
 
