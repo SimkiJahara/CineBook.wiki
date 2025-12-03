@@ -249,332 +249,259 @@ Functional requirements describe the core functionalities of the cinema booking 
 #### 3.1.1 User Registration and Authentication
 
 **User Story**: As a potential user (buyer or theater owner), I want to register for an account so that I can access the system's features securely.  
-**Acceptance Criteria**:  
-- The system shall provide separate registration forms for buyers (role: user) and theater owners (role: theater).  
-- Required fields include email or phone number, password, full name, and role selection.  
-- Upon submission, the system sends an OTP (One-Time Password) via email for verification.  
-- Successful registration creates a user profile in the database and redirects to the login page.  
-- Error handling: Display clear messages for invalid inputs (weak password, duplicate email).  
-- The system prevents registration if the email/phone is already in use.  
+**Acceptance Criteria**:
+- The system shall provide separate registration forms for buyers (role: user) and theater owners (role: theater).
+- Required fields include email or phone number, password, full name, and role selection.
+- Upon submission, the system sends an OTP (One-Time Password) via email for verification.
+- Successful registration creates a user profile in the database and redirects to the login page.
+- Error handling: Display clear messages for invalid inputs (weak password, duplicate email).
+- The system prevents registration if the email/phone is already in use.
 
 **User Story**: As a registered user (buyer or theater owner), I want to log in to my account so that I can access personalized features like bookings or dashboard.  
-**Acceptance Criteria**:  
-- The system shall provide a login form accepting email/phone and password.  
-- Upon submission, the system authenticates credentials against the database.  
-- Successful login generates a session token and redirects based on role: buyers to the movie listings page, theater owners to their dashboard.  
-- Failed login (wrong credentials) displays an error message.  
-- Include a "Forgot Password" option that sends a reset link to the registered email.  
-- Logout functionality clears the session and redirects to the home page.  
+**Acceptance Criteria**:
+- The system shall provide a login form accepting email/phone and password.
+- Upon submission, the system authenticates credentials against the database.
+- Successful login generates a session token and redirects based on role: buyers to the movie listings page, theater owners to their dashboard.
+- Failed login (wrong credentials) displays an error message.
+- Include a "Forgot Password" option that sends a reset link to the registered email.
+- Logout functionality clears the session and redirects to the home page.
 
 **User Story**: As a registered user, I want to recover my password so that I can regain access if forgotten.  
-**Acceptance Criteria**:  
-- User enters registered email on the forgot password form.  
-- System sends a link via email.  
-- Successful reset logs the user in and updates the password in the database.  
+**Acceptance Criteria**:
+- User enters registered email on the forgot password form.
+- System sends a link via email.
+- Successful reset logs the user in and updates the password in the database.
 
 #### 3.1.2 User Profile and Booking History
 
 **User Story**: As a buyer, I want to view and edit my profile so that I can keep my information up-to-date for bookings and communications.  
-**Acceptance Criteria**:  
-- Upon login, buyers access a "My Profile" section displaying current details (name, email/phone, address, payment methods).  
-- Editable fields include name, address, phone, and adding/removing saved payment methods (bKash/Nagad accounts).  
-- Changes require confirmation.  
-- Profile photo upload is supported.  
-- System saves updates to the database and shows a success message.  
-- Validation: Ensure email/phone format is correct; prevent saving without required fields.  
+**Acceptance Criteria**:
+- Upon login, buyers access a "My Profile" section displaying current details (name, email/phone, address, payment methods).
+- Editable fields include name, address, phone, and adding/removing saved payment methods (bKash/Nagad accounts).
+- Changes require confirmation.
+- Profile photo upload is supported.
+- System saves updates to the database and shows a success message.
+- Validation: Ensure email/phone format is correct; prevent saving without required fields.
 
 **User Story**: As a buyer, I want to view my booking history so that I can track past and upcoming movie tickets.  
-**Acceptance Criteria**:  
-- In the "My Bookings" section, display a list of all bookings with details: movie title, showtime, branch, seats, date, QR code, and status (confirmed, used, cancelled).  
-- Filter options: by date range, movie, or status.  
-- For upcoming bookings, show reschedule/cancel options (if within policy, e.g., 24 hours before showtime).  
-- No data for non-logged-in users; redirect to login if accessed.  
+**Acceptance Criteria**:
+- In the "My Bookings" section, display a list of all bookings with details: movie title, showtime, branch, seats, date, QR code, and status (confirmed, used, cancelled).
+- Filter options: by date range, movie, or status.
+- For upcoming bookings, show reschedule/cancel options (if within policy, e.g., 24 hours before showtime).
+- No data for non-logged-in users; redirect to login if accessed.
 
-**User Story**: As a theater owner, I want a dashboard to view my theater profile, branches so that I can manage my operations effectively.  
-**Acceptance Criteria**:  
-- Upon login, theater owners access a role-specific dashboard showing theater profile (name, contact info), list of branches.  
-- Editable theater profile: Update name, description, contact details, and add/remove branches (each branch includes address, seat layout).  
-- Real-time updates via WebSockets for live booking counts.  
-- Access restricted to theater owner role; super-admin can view all dashboards.  
+**User Story**: As a theater owner, I want a dashboard to view my theater profile and branches so that I can manage my operations effectively.  
+**Acceptance Criteria**:
+- Upon login, theater owners access a role-specific dashboard showing theater profile (name, contact info) and list of branches.
+- Editable theater profile: Update name, description, contact details, and add/remove branches (each branch includes address, seat layout).
+- Real-time updates via WebSockets for live booking counts.
+- Access restricted to theater owner role; super-admin can view all dashboards.
 
 #### 3.1.3 Customer Support and Feedback System
 
 **User Story**: As a user, I want to provide feedback or ratings on the system so that I can help improve the service.  
-**Acceptance Criteria**:  
-- Post-booking or on a dedicated "Feedback" page, users submit ratings (1-5 stars) and comments on aspects like app usability, booking process, or theater experience.  
-- For system-wide feedback, include a form with optional fields for email (for follow-up).  
-- Aggregate feedback: Display average ratings publicly (anonymized) and store in database for admin review.  
-- Prevent spam: Limit submissions to one per user per week; require login for post-booking feedback.  
-- Thank-you message after submission.  
+**Acceptance Criteria**:
+- Post-booking or on a dedicated "Feedback" page, users submit ratings (1–5 stars) and comments on aspects like app usability, booking process, or theater experience.
+- For system-wide feedback, include a form with optional fields for email (for follow-up).
+- Aggregate feedback: Display average ratings publicly (anonymized) and store in database for admin review.
+- Prevent spam: Limit submissions to one per user per week; require login for post-booking feedback.
+- Thank-you message after submission.
 
 **User Story**: As a theater owner or super-admin, I want to view and respond to feedback so that I can resolve user issues efficiently.  
-**Acceptance Criteria**:  
-- In the dashboard, list all feedback entries, filterable by user, category, or date.  
-- View full details, including attachments; add notes or responses if needed.  
+**Acceptance Criteria**:
+- In the dashboard, list all feedback entries, filterable by user, category, or date.
+- View full details, including attachments; add notes or responses if needed.
 - For theater owners, view only tickets related to their branches; super-admin sees all.
 
-#### 3.1.4: Movie Details and Showtime Selection
+#### 3.1.4 Movie Details and Showtime Selection
 
-**User Story:** As a Movie Patron, I want to view detailed information about a movie and see a list of available showtimes so that I can choose the best time and location for my viewing experience.
-
-* **Display Movie Details**: The system must display the movie's title, synopsis, runtime, genre, cast, and high-resolution poster/image upon selection.
-* **Display Showtime List**: The system must list all available showtimes for the selected movie, filtered by date and cinema location (if applicable).
-* **Select a Showtime**: The user must be able to select an available showtime, which will then proceed to the seat selection interface.
-* **Show Price Information**: The system must clearly display the ticket price associated with the selected showtime before the user proceeds to seat selection
-
----
+**User Story**: As a Movie Patron, I want to view detailed information about a movie and see a list of available showtimes so that I can choose the best time and location for my viewing experience.  
+**Acceptance Criteria**:
+- The system must display the movie's title, synopsis, runtime, genre, cast, and high-resolution poster/image upon selection.
+- The system must list all available showtimes for the selected movie, filtered by date and cinema location (if applicable).
+- The user must be able to select an available showtime, which will then proceed to the seat selection interface.
+- The system must clearly display the ticket price associated with the selected showtime before the user proceeds to seat selection.
 
 #### 3.1.5 Seat Selection Interface
 
-**User Story:** As a Movie Patron, I want to view an interactive seating map and easily select/deselect my seats so that I can reserve my preferred spots in the cinema hall and see the updated total cost.
-
-* **Display Seating Map**: The system must display an interactive, visual map of the cinema hall for the selected showtime.
-* **Indicate Seat Status**: The map must visually differentiate between available seats (selectable), reserved/sold seats (unselectable), and currently selected seats (by the user).
-* **Select and Deselect Seats**: The user must be able to select and deselect seats by clicking or tapping them. Selected seats must be added to a temporary reservation list.
-* **Display Total Cost**: The system must dynamically update and display the total cost based on the number of selected seats.
-* **Proceed to Checkout**: A button must be available to proceed from the seat selection interface to the payment or confirmation page.
-
----
+**User Story**: As a Movie Patron, I want to view an interactive seating map and easily select/deselect my seats so that I can reserve my preferred spots in the cinema hall and see the updated total cost.  
+**Acceptance Criteria**:
+- The system must display an interactive, visual map of the cinema hall for the selected showtime.
+- The map must visually differentiate between available seats (selectable), reserved/sold seats (unselectable), and currently selected seats (by the user).
+- The user must be able to select and deselect seats by clicking or tapping them. Selected seats must be added to a temporary reservation list.
+- The system must dynamically update and display the total cost based on the number of selected seats.
+- A button must be available to proceed from the seat selection interface to the payment or confirmation page.
 
 #### 3.1.6 Movie Reviews and Ratings
 
-**User Story:** As a Movie Patron, I want to submit a rating and a written review for a movie so that I can share my opinion with the community and help others make informed viewing decisions.
+**User Story**: As a Movie Patron, I want to submit a rating and a written review for a movie so that I can share my opinion with the community and help others make informed viewing decisions.  
+**Acceptance Criteria**:
+- The system must display all submitted reviews and ratings for a specific movie, ordered by recency.
+- The system must calculate and display the current average star rating for the movie (e.g., 4.2/5 stars).
+- Authenticated users must be able to submit a rating between 1 and 5 stars for a movie.
+- Authenticated users must be able to submit a text-based review (limited to 500 characters) along with their rating.
+- The system must prevent a single user from submitting more than one review per movie.
 
-* **View All Reviews**: The system must display all submitted reviews and ratings for a specific movie, ordered by recency.
-* **Display Average Rating**: The system must calculate and display the current average star rating for the movie (e.g., 4.2/5 stars).
-* **Submit a Rating**: Authenticated users must be able to submit a rating between 1 and 5 stars for a movie.
-* **Submit a Text Review**: Authenticated users must be able to submit a text-based review (limited to 500 characters) along with their rating.
-* **Prevent Duplicate Review**: The system must prevent a single user from submitting more than one review per movie.
+#### 3.1.7 View Movie Listings Page
 
-#### 3.1.7 VIEW MOVIE LISTINGS PAGE
+**User Story**: As a theatre-goer, I want to see a movie listings page, so that I know which movies are available for watching across all theatres.
 
-**USER STORY: As a theatre-goer, I want to see a movie listings page, so that I know which movies are available for watching across all theatres.** 
+**Child Story**: As a theatre-goer, I want to see listings of all movies available today across all theaters, so that I know what is immediately watchable.  
+**Acceptance Criteria (BDD Scenarios)**:
+- **Scenario**: Movies are no longer available for today  
+  Given there are no movies scheduled for today at a time-slot later than when I am browsing the listing,  
+  When I visit the “Showing today!” page,  
+  Then I should see a hyperlink saying “No more movies available for today. Check weekly movies instead” that directs me to the weekly movie listings page instead.
+- **Scenario**: Movies are available today  
+  Given there are movies scheduled for today at a time-slot later than when I am browsing the listing,  
+  When I visit the “Showing today!” page,  
+  Then I should see a list of movies, with their title, genres, poster, and list of theatre branches where they are available for today.
+- **Scenario**: User clicks on a theatre branch on a movie card  
+  Given there is a movie card in the movie listings page that shows the list of branches where that movie is available today,  
+  When I click a branch from the list,  
+  Then I am directed to the screening listings page where the filters for the movie name, branch name and today’s date are automatically applied.
 
-1. **Child Story: As a theatre-goer, I want to see listings of all movies available today across all theaters, so that I know what is immediately watchable.**
+**Child Story**: As a theatre-goer, I want to see listings of all movies available this week across all theatres, so that I can plan for the week.  
+**Acceptance Criteria (BDD Scenarios)**:
+- **Scenario**: Movies are no longer available for this week  
+  Given there are no movies scheduled for this week on a day later than when I am browsing the listing,  
+  When I visit the “Showing this week!” page,  
+  Then I should see a message saying “No movies available for this week. Please wait for next week’s schedule to be published.”
+- **Scenario**: Movies are available this week  
+  Given there are movies scheduled for this week on a day later than when I am browsing the listing,  
+  When I visit the “Showing this week!” page,  
+  Then I should see a list of movies, with their title, genres, poster, and list of theatre branches where they are available for any day of the week.
+- **Scenario**: User clicks on a theatre branch on a movie card  
+  Given there is a movie card in the movie listings page that shows the list of branches where that movie is available for the week,  
+  When I click a branch from the list,  
+  Then I am directed to the screening listings page where the filters of the movie name and branch name are automatically applied.
 
-    Acceptance Criteria (BDD Scenarios):
-    - *Scenario: Movies are no longer available for today*  
+**Child Story**: As a theatre-goer, I want to see listings of movies that are coming soon, i.e., not yet premiered anywhere, so that I do not miss any new releases.  
+**Acceptance Criteria (BDD Scenarios)**:
+- **Scenario**: No new movies that are coming soon  
+  Given there are no movies scheduled to premiere soon,  
+  When I visit the “Coming Soon!” page,  
+  Then I should see a hyperlink saying “We do not have any upcoming releases. Browse already available shows instead” that can direct me to the weekly movie listings page instead.
+- **Scenario**: Releases are coming soon  
+  Given there are movies scheduled to premiere soon,  
+  When I visit the “Coming Soon!” page,  
+  Then I should see a list of movies, with their title, genres, poster, and a list of theatre branches where they will be available in the future.
+- **Scenario**: User clicks on a theatre branch on a movie card  
+  Given there is a movie card in the movie listings page that shows the list of branches where the movie will be premiering soon,  
+  When I click a branch from the list,  
+  Then I am shown a tentative date of the premiere.
 
-        Given there are no movies scheduled for today at a time-slot later than when I am browsing the listing,  
-When I visit the “Showing today!” page,  
-Then I should see a hyperlink saying “No more movies available for today. Check weekly movies instead” that directs me to the weekly movie listings page instead.
+#### 3.1.8 View Screening Listings Page
 
-    - *Scenario: Movies are available today*  
+**User Story**: As a theatre-goer, I want to see a screening listings page, so that I can know the theatre chain, branch, day of the week, time-slot, hall number, and ticket price of each screening.  
+**Acceptance Criteria**:
+- Given there are movie screenings available for the week,  
+  When I visit the screening listings page,  
+  Then I should see a list of all screenings for all movies across all theatres for the week.
+- Each screening in the screening list should have the movie title, the theatre company name, the branch of the theater, the hall of the branch, the day on which it is showing, the time-slot of the day, and lastly the ticket prices for different seats of that hall.
+- All available screenings will be shown in the listing, unless a filter is applied.
+- A screening listing differs from a movie listing in the way that a movie card will only display the details of the movie itself (title, genre, duration, and list of theatre branches that have obtained the right to screen that movie). On the other hand, a screening card will have the full detailed description of the screening: movie to be screened, where specifically it will be screened (company, branch, hall), when specifically it will be screened (day and time), and how much the screening costs to watch (different ticket prices for different seat types).
 
-        Given there are movies scheduled for today at a time-slot later than when I am browsing the listing,  
-When I visit the “Showing today!” page,  
-Then I should see a list of movies, with their title, genres, poster, and list of theatre branches where they are available for today.  
+#### 3.1.9 Filter Screening Listings Page
 
+**User Story**: As a theatre-goer, I want to filter the screening listings using multiple criteria so that I can quickly find screenings that match my preferences.
 
-    - *Scenario: User clicks on a theatre branch on a movie card*  
+**Child Story**: As a theatre-goer, I want to filter screenings by movie title.  
+**Acceptance Criteria (BDD Scenarios)**:
+- Given I am on the screening listings page  
+  And there are screenings available for the week  
+  And there is a searchable list of movies that are available to book on the platform in the filters section  
+  And I can pick one or more movies from that movie list for filtering  
+  When I pick the movie names that I want to filter  
+  And click the Apply Filter button  
+  Then I will be shown all the screenings for that specific movie across all halls of all branches of all theatre companies during the entire week.
 
-        Given there is a movie card in the movie listings page that shows the list of branches where that movie is available today,  
-When I click a branch from the list,  
-Then I am directed to the screening listings page where the filters for the movie name, branch name and today’s date are automatically applied.  
+**Child Story**: As a theatre-goer, I want to filter screenings by theatre company name.  
+**Acceptance Criteria (BDD Scenarios)**:
+- Given I am on the screening listings page  
+  And there are screenings available for the week  
+  And there is a list of theatre companies that are registered on the platform in the filters section  
+  And I can pick one or more companies from that company list for filtering  
+  When I pick the company names that I want to filter  
+  And click the Apply Filter button  
+  Then I will be shown all the screenings for all movies available across all halls of all branches of that specific theatre company during the entire week.
 
-        More on the screening listings page and its filtering system later on in the document.
+**Child Story**: As a theatre-goer, I want to filter screenings by theatre branch.  
+**Acceptance Criteria (BDD Scenarios)**:
+- Given I am on the screening listings page  
+  And there are screenings available for the week  
+  And there is a list of branches given for each theater company that is registered on the platform in the filters section  
+  And I can select one or more branches from the list of branches (branches can belong to different companies)  
+  When I select the theatre branches that I want to filter  
+  And click the Apply Filter button  
+  Then I will be shown all the screenings for all movies available across all halls of the specifically selected branches during the entire week.
 
-2. **Child Story: As a theatre-goer, I want to see listings of all movies available this week across all theatres, so that I can plan for the week.**
+**Child Story**: As a theatre-goer, I want to filter screenings by day of the week.  
+**Acceptance Criteria (BDD Scenarios)**:
+- Given I am on the screening listings page  
+  And there are screenings available for the week  
+  And the days of the week are enlisted where only the current day and upcoming days can be selected  
+  When I pick one or more days from the available days for filtering  
+  And click the Apply Filter button  
+  Then I will be shown all the screenings for all movies available across all theatres on that specific day(s) of the week.
 
-    Acceptance Criteria (BDD Scenarios):
-    - *Scenario: Movies are no longer available for this week*  
+**Child Story**: As a theatre-goer, I want to filter screenings by a range of time.  
+**Acceptance Criteria (BDD Scenarios)**:
+- Given I am on the screening listings page  
+  And there are screenings available for the week  
+  And I can select the lower end and upper end of the time from an available time picker  
+  When I input either end or both ends of the time range that I want to filter  
+  And click the Apply Filter button  
+  Then I will be shown all the screenings for all movies available across all theaters on all days of the week within that specific time range.
 
-        Given there are no movies scheduled for this week on a day later than when I am browsing the listing,  
-When I visit the “Showing this week!” page,  
-Then I should see a message saying “No movies available for this week. Please wait for next week’s schedule to be published.”
+**Child Story**: As a theatre-goer, I want to filter screenings by a range of ticket pricing.  
+**Acceptance Criteria (BDD Scenarios)**:
+- Given I am on the screening listings page  
+  And there are screenings available for the week  
+  And I can select the lower end and upper end of the price range from an available price picker  
+  When I input either end or both ends of the price range that I want to filter  
+  And click the Apply Filter button  
+  Then I will be shown all the screenings for all movies across all theatre halls on all days of the week that meet that price criteria.
 
-    - *Scenario: Movies are available this week*  
+**Child Story**: As a theatre-goer, I want to filter screenings by a combination of all available filtering parameters.  
+**Acceptance Criteria**:
+- I will be able to apply any set of combinations of the filters detailed in the above child stories.
 
-        Given there are movies scheduled for this week on a day later than when I am browsing the listing,  
-When I visit the “Showing this week!” page,  
-Then I should see a list of movies, with their title, genres, poster, and list of theatre branches where they are available for any day of the week.  
+#### 3.1.10 Payment Integration for Tickets
 
-    - *Scenario: User clicks on a theatre branch on a movie card*  
-
-        Given there is a movie card in the movie listings page that shows the list of branches where that movie is available for the week,  
-When I click a branch from the list,  
-Then I am directed to the screening listings page where the filters of the movie name and branch name are automatically applied. 
-
-        More on the screening listings page and its filtering system later on in the document.
-  
-3. **Child Story: As a theatre-goer, I want to see listings of movies that are coming soon, i.e., not yet premiered anywhere, so that I do not miss any new releases.**
-
-    Acceptance Criteria (BDD Scenarios):
-    - *Scenario: No new movies that are coming soon*  
-
-        Given there are no movies scheduled to premiere soon,  
-When I visit the “Coming Soon!” page,  
-Then I should see a hyperlink saying “We do not have any upcoming releases. Browse already available shows instead” that can direct me to the weekly movie listings page instead.
-
-    - *Scenario: Releases are coming soon*  
-
-        Given there are movies scheduled to premiere soon,  
-When I visit the “Coming Soon!” page,  
-Then I should see a list of movies, with their title, genres, poster, and a list of theatre branches where they will be available in the future.  
-
-    - *Scenario: User clicks on a theatre branch on a movie card*  
-
-        Given there is a movie card in the movie listings page that shows the list of branches where the movie will be premiering soon,  
-When I click a branch from the list,  
-Then I am shown a tentative date of the premiere.
-
-#### 3.1.8 VIEW SCREENING LISTINGS PAGE
-
-**USER STORY: As a theatre-goer, I want to see a screening listings page, so that I can know the theatre chain, branch, day of the week, time-slot, hall number, and ticket price of each screening.**
-
-Given there are movie screenings available for the week,  
-When I visit the screening listings page,  
-Then I should see a list of all screenings for all movies across all theatres for the week.  
-Each screening in the screening list should have the movie title, the theatre company name, the branch of the theater, the hall of the branch, the day on which it is showing, the time-slot of the day, and lastly the ticket prices for different seats of that hall.
-
-All available screenings will be shown in the listing, unless a filter is applied. More on filtering the screening list later.
-
-A screening listing differs from a movie listing in the way that a movie card will only display the details of the movie itself (title, genre, duration, and list of theatre branches that have obtained the right to screen that movie).  
-On the other hand, a screening card will have the full detailed description of the screening:
-- Movie to be screened.
-- Where specifically it will be screened, that is, the company, branch and hall of the theater where the screening will take place.
-- When specifically it will be screened, i.e., the day and time of the screening.
-- How much the screening costs to watch, i.e., different ticket prices for different seat types of that specific hall.
-
-#### 3.1.9 FILTER SCREENING LISTINGS PAGE
-
-**USER STORY: As a theatre-goer, I want to see a movie listings page, so that I know which movies are available for watching across all theatres.** 
-
-1. **Child Story: As a theatre-goer, I want to filter screenings by movie title, so that I can see all the available screenings of that movie across all theatre halls on all days of the week.**
-
-    Acceptance Criteria (BDD Scenarios):  
-Given I am on the screening listings page  
-And there are screenings available for the week  
-And there is a searchable list of movies that are available to book on the platform in the filters section  
-And I can pick one or more movies from that movie list for filtering  
-When I pick the movie names that I want to filter  
-And click the Apply Filter button  
-Then I will be shown all the screenings for that specific movie across all halls of all branches of all theatre companies during the entire week.
-
-2. **Child Story: As a theatre-goer, I want to filter screenings by theatre company name, so that I can see what is available across all the branches of that specific company for the week.**
-
-    Acceptance Criteria (BDD Scenarios):  
-Given I am on the screening listings page  
-And there are screenings available for the week  
-And there is a list of theatre companies that are registered on the platform in the filters section  
-And I can pick one or more companies from that company list for filtering  
-When I pick the company names that I want to filter  
-And click the Apply Filter button  
-Then I will be shown all the screenings for all movies available across all halls of all branches of that specific theatre company during the entire week.
-  
-3. **Child Story: As a theatre-goer, I want to filter screenings by theatre branch, so that I can see what is available across all the halls of that specific branch for the week.**
-
-    Acceptance Criteria (BDD Scenarios):  
-Given I am on the screening listings page  
-And there are screenings available for the week  
-And there is a list of branches given for each theater company that is registered on the platform in the filters section  
-And I can select for filtering one or more branches from the list of branches, where the total set of my selected branches can belong to one or more theatre companies (e.g. the Panthapath branch of Star Cineplex and the Jamuna Future Park branch of Blockbuster Cinemas can be selected together)  
-When I select the theatre branches that I want to filter  
-And click the Apply Filter button  
-Then I will be shown all the screenings for all movies available across all halls of the specifically selected branches during the entire week.
-
-4. **Child Story: As a theatre-goer, I want to filter screenings by day of the week, so that I can see all screenings available across all theatres on that specific day.**
-
-    Acceptance Criteria (BDD Scenarios):  
-Given I am on the screening listings page  
-And there are screenings available for the week  
-And the days of the week are enlisted where only the current day and upcoming days can be selected (i.e. previous days are not selectable)  
-And I can pick one or more days from the available days for filtering  
-When I pick the days of the week that I want to filter  
-And click the Apply Filter button  
-Then I will be shown all the screenings for all movies available across all theatres on that specific day(s) of the week.  
-
-5. **Child Story: As a theatre-goer, I want to filter screenings by a range of time, so that I can see all screenings available across all theatres on all days within that specific time range.**
-
-    Acceptance Criteria (BDD Scenarios):  
-Given I am on the screening listings page  
-And there are screenings available for the week  
-And I can select the lower end and upper end of the time from an available time picker  
-When I input either end or both ends of the time range that I want to filter  
-And click the Apply Filter button  
-Then I will be shown all the screenings for all movies available across all theaters on all days of the week within that specific time range.   E.g., when I select 4:00pm to 6:30pm, I will be shown a filtered list of screenings starting between 4pm and 6:30pm.
-
-6. **Child Story: As a theatre-goer, I want to filter screenings by a range of ticket pricing, so that I can see all screenings available across all theatres during the entire week, given that the screening is offered within that price range.**
-
-    Acceptance Criteria (BDD Scenarios):  
-Given I am on the screening listings page  
-And there are screenings available for the week  
-And I can select the lower end and upper end of the price range from an available price picker  
-When I input either end or both ends of the price range that I want to filter  
-And click the Apply Filter button  
-Then I will be shown all the screenings for all movies available across all theatre halls on all days of the week that meet that price criteria.  
-For example, if hall 1 of the Panthapath branch of Star Cineplex has three two ticket prices (350Tk for regular seats and 550Tk for premium seats) for a screening of Zootopia on Thursday at 4:30pm, and if the price range that I filtered by is 300Tk - 400Tk, then hall 1 will show up in the filtered list as it has at least one seat type that meets the specified range.
-
-7. **Child Story: As a theatre-goer, I want to filter screenings by a combination of all available filtering parameters.**
-
-    Acceptance Criteria (BDD Scenarios):  
-I will be able to apply any set of combinations of the filters detailed in the above child stories.
-
-#### 3.1.10 Payment integration for tickets
-**User Story : As a registered user , i want to make secure online payments for my booked movie tickets so that my booking can be confirmed without any issue.i want multiple payment options like : credit card,mobile banking,digital wallet and all payment ways to be secured**
-
-Success : 
-
-* The user selects a preferred payment method and will be able to completes the transaction successfully.
-
-
-* The payment gateway processes the transaction , confirms the payment and returns a success response.
-
-
-* The system generates a digital receipt and then  proceeds to ticket confirmation
-
-Failure : 
-
-* If the payment credentials are invalid, the system will display a message : “Invalid payment details.”
-
-
-* If payment fails or is declined, user is notified: “Transaction failed. Please try again.”
-
-
-* If there is any  network issues or timeout, the system will tell  the user to retry.
+**User Story**: As a registered user, I want to make secure online payments for my booked movie tickets so that my booking can be confirmed without any issue. I want multiple payment options like credit card, mobile banking, digital wallet and all payment ways to be secured.  
+**Acceptance Criteria (Success)**:
+- The user selects a preferred payment method and completes the transaction successfully.
+- The payment gateway processes the transaction, confirms the payment and returns a success response.
+- The system generates a digital receipt and then proceeds to ticket confirmation.  
+**Acceptance Criteria (Failure)**:
+- If the payment credentials are invalid, the system will display a message: “Invalid payment details.”
+- If payment fails or is declined, user is notified: “Transaction failed. Please try again.”
+- If there is any network issues or timeout, the system will tell the user to retry.
 
 #### 3.1.11 Ticket Confirmation and QR Code Delivery
-**User story : As a user, I want to receive a digital confirmation and a QR code for my booked ticket so that I can easily verify and enter the cinema hall without physical tickets.i want after my payment is verified,the system will show me a ticket id and QR code representing booking details**
 
-Success:
+**User Story**: As a user, I want to receive a digital confirmation and a QR code for my booked ticket so that I can easily verify and enter the cinema hall without physical tickets. I want after my payment is verified, the system will show me a ticket id and QR code representing booking details.  
+**Acceptance Criteria (Success)**:
+- If the payment is successful, the system displays a confirmation page and QR code.
+- A confirmation email or SMS with the QR code is sent to the user.
+- The ticket details are saved in the user’s booking history for future viewing or reference.  
+**Acceptance Criteria (Failure)**:
+- If the system cannot generate a QR code, then it will display an alert message: “Unable to generate ticket. Please contact support.”
+- If email/SMS sending fails, the user is notified with alternative download options.
+- If the seat becomes unavailable due to concurrent booking, a full refund is initiated automatically.
 
-* If the payment is  successful,the system displays  a confirmation page and QR code
-* A confirmation email or SMS with the QR code is sent to the user.
-* The ticket details is saved  in the user’s booking history for future viewing or reference
+#### 3.1.12 Admin Dashboard for Cinema
 
-Failure : 
-* If the system can not generate a QR code, then it will display an alert message: “Unable to generate ticket. Please contact support.”
-
-
-* If email/SMS sending fails, the user is notified with alternative download options.
-
-
-* If the seat becomes unavailable due to concurrent booking, a full refund is initiated automatically.
-
-
-#### 3.1.12 Admin Dashboard for cinema
-**User Story : As an admin, I want to manage cinema operations through a  dashboard so that I can monitor bookings, payments, schedules, and seat availability efficiently.i want to manage all cinema related operations from one window.**
-
-Success : 
-
-* The Admin logs in securely and will be able to accesses the dashboard.
-
-
-* The dashboard displays real time information such as total bookings,revenue and seat occupancy rates.
-
-
-* The admin can easily add, update, or remove movie listings and showtimes from the system
-
-Failure : 
-
-* If the admin enters incorrect login credentials, the system displays “Access denied.”
-
-
-* If live data cannot be fetched due to a system issue, the dashboard shows: “Unable to load data. Please refresh.”
-
-
-* If the admin attempts to delete a currently active movie schedule, the system displays a warning message asking for confirmation before proceeding.
-
+**User Story**: As an admin, I want to manage cinema operations through a dashboard so that I can monitor bookings, payments, schedules, and seat availability efficiently. I want to manage all cinema related operations from one window.  
+**Acceptance Criteria (Success)**:
+- The Admin logs in securely and accesses the dashboard.
+- The dashboard displays real time information such as total bookings, revenue and seat occupancy rates.
+- The admin can easily add, update, or remove movie listings and showtimes from the system.  
+**Acceptance Criteria (Failure)**:
+- If the admin enters incorrect login credentials, the system displays “Access denied.”
+- If live data cannot be fetched due to a system issue, the dashboard shows: “Unable to load data. Please refresh.”
+- If the admin attempts to delete a currently active movie schedule, the system displays a warning message asking for confirmation before proceeding.
 
 
 ### 3.2 Non-Functional Requirements (NFRs)
